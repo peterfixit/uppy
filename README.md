@@ -185,10 +185,4 @@ The GUI log rotates to `gui.log.old` after approximately 2 MB.
 ### License
 
 UPPY is released under the MIT License. See [LICENSE](LICENSE).
-Bundled build dependencies retain their own licenses; see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-
-
-
-
+Bundled build dependencies retain their own licenses; consult the notices included with the matching source bundle.
